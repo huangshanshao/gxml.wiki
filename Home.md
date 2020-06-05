@@ -1,1 +1,1 @@
-Welcome to the gxml wiki!
+请在搜索了输入你需要的字
